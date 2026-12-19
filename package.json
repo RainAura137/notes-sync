@@ -1,0 +1,1 @@
+{"engines":{"node":">=18"},"name":"notes-sync","private":true,"scripts":{"start":"node index.js"},"version":"1.0.0"}
